@@ -8,3 +8,15 @@ function canVote(age) {
   }
 }
 console.log(canVote(age));
+
+function vote(age) {
+  return age > 1 ? 1 : 2;
+}
+console.log(vote(0));
+console.log(vote(3));
+
+function mayVote(age) {
+  return age > 10 ? 'can vote' : 'Goobye';
+}
+console.log(mayVote(9));
+console.log(mayVote(15));
