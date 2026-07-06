@@ -1,0 +1,22 @@
+function transformEvenNumbers(values: number[]): number[] {
+  const result: number[] = [];
+
+  for (let i = 0; i < values.length; i++) {
+    const current: number = values[i];
+    if (current % 2 === 0) {
+      result.push(current * 10);
+    }
+  }
+
+  return result;
+}
+
+function transformEvenNumbersDeclarative(values: number[]): number[] {
+  return values
+    .filter((num) => num % 2 === 0) // оставить только чётные
+    .map((num) => num * 10); // умножить на 10
+}
+console.log(transformEvenNumbers([]));
+console.log(transformEvenNumbers([1, 2, 3, 4]));
+console.log(transformEvenNumbers([5, 7, 9]));
+console.log(transformEvenNumbers([0, -2, 11]));
